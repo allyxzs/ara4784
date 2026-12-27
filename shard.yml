@@ -1,0 +1,10 @@
+name: ara4784
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Contemporary Circus Curator — contemporary circus curator with annotated selection, criteria, personal rankings and local recommendations (ARA 4784, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4784:
+    main: src/main.cr
